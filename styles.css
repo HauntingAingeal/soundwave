@@ -22,3 +22,17 @@ body {
   display: flex;
   flex-direction: column;
 }
+
+.nav-logo i {
+  font-size: 32px;
+  color: #1DB954;
+}
+
+.nav-library i,p{
+  color: #B7B3B6;
+  font-size: 14px;
+}
+.nav-library{
+  display: flex;
+  align-items: center;
+}
