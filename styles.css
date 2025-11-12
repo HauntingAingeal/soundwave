@@ -1,6 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
 * {
   margin: 0;
@@ -17,6 +15,7 @@ body {
 .container {
   display: flex;
   width: 100vh;
+  height: 100vh;
 }
 
 .sidebar {
@@ -86,8 +85,33 @@ p {
   color: #fff;
 }
 
-.nav-playlist p,.nav-podcast p {
+.nav-playlist p,
+.nav-podcast p {
   font-size: 12px;
   margin-top: 8px;
   color: #b7b3b6;
+}
+.nav-footer {
+  margin-top: auto;
+}
+
+.nav-footer a {
+  text-decoration: none;
+  color: #b7b3b6;
+  font-size: 12px;
+  margin-right: 16px;
+  margin-bottom: 8px;
+}
+.nav-lang-button {
+  background: #000;
+  border: 1px solid #b7b3b6;
+  padding: 6px 16px;
+  color: #b7b3b6;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.nav-lang-button:hover {
+  background: #1db954;
+  color: #fff;
 }
