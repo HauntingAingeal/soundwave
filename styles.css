@@ -115,3 +115,24 @@ p {
   background: #1db954;
   color: #fff;
 }
+
+
+main {
+  padding: 24px;
+}
+
+.search-bar {
+  background-color: #121212;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  width: 300px;
+}
+.search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  margin-left: 8px;
+}
